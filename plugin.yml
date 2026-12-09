@@ -1,0 +1,19 @@
+name: KarlikDuels
+version: 2.0.0
+main: ru.karlik.duels.KarlikDuels
+api-version: '1.21'
+softdepend: [Essentials, EssentialsX, PlaceholderAPI, TAB]
+commands:
+  lobby:
+    description: Создание и управление дуэльным лобби
+    usage: /lobby <ник|accept|deny|leave>
+  arena:
+    description: Управление аренами KarlikDuels
+    usage: /arena
+  duel:
+    description: Управление KarlikDuels
+    usage: /duel reload
+permissions:
+  karlikduels.use: { default: true }
+  karlikduels.arena: { default: op }
+  karlikduels.admin: { default: op, children: { karlikduels.arena: true } }

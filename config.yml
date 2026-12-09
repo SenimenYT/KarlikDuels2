@@ -1,0 +1,35 @@
+settings:
+  duel-world: "DUELS"
+  invitation-seconds: 15
+  duel-time-minutes: 15
+  countdown-seconds: 5
+  duel-item-give-on-join: true
+  duel-item-name: "&bДуэли"
+  exit-spawn:
+    world: "DUELS"
+    x: 38.907
+    y: -40.0
+    z: -40.970
+    yaw: 0
+    pitch: 0
+
+# Название kit должно совпадать с названием набора в EssentialsX/kits.yml.
+# Добавь новый блок сюда, чтобы набор появился в меню.
+kits:
+  classic:
+    display-name: "&bКлассика"
+    icon: DIAMOND_SWORD
+  netherite:
+    display-name: "&5Незерит"
+    icon: NETHERITE_SWORD
+
+maps:
+  desert:
+    display-name: "&eПустыня"
+    icon: SAND
+  forest:
+    display-name: "&aЛес"
+    icon: OAK_SAPLING
+
+messages:
+  prefix: "&8[&#4E6DCCKarlikDuels&8] "
